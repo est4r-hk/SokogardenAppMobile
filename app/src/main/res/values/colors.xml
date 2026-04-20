@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_purple">#CBC3E3</color>
+    <color name="amethyst">#9570c6</color>
+    <color name="silver_wisteria">#DAD4DF</color>
+    <color name="midnight_orchid">#312A44</color>
+    <color name="pompadour">#720058</color>
+</resources>
